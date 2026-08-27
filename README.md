@@ -66,25 +66,6 @@ Projeto acadêmico no qual atuo na equipe de **Backend**, desenvolvendo a estrut
 * Organização de módulos
 * Validação de dados
 
-🔗 Projeto em desenvolvimento
-
----
-
-### Java — Programação Orientada a Objetos
-
-Projetos desenvolvidos durante meus estudos de Java e POO.
-
-**Conceitos praticados:**
-
-* Classes e objetos
-* Encapsulamento
-* Herança
-* Polimorfismo
-* Construtores
-* Getters e Setters
-* Override
-* Overload
-
 ---
 
 ## 📚 Atualmente estudando
