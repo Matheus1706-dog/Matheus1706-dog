@@ -47,26 +47,6 @@ Atualmente utilizo projetos acadêmicos e pessoais para transformar meus estudos
 
 ---
 
-## 🚀 Projetos em destaque
-
-### MacroManiacs
-
-Projeto acadêmico no qual atuo na equipe de **Backend**, desenvolvendo a estrutura da API e componentes comuns da aplicação.
-
-**Tecnologias:**
-
-`NestJS` `TypeScript` `Node.js` `REST API`
-
-**Principais conceitos:**
-
-* DTOs
-* Guards
-* Interceptors
-* Exception Filters
-* Organização de módulos
-* Validação de dados
-
----
 
 ## 📚 Atualmente estudando
 
