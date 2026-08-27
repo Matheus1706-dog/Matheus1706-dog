@@ -33,18 +33,6 @@ Atualmente utilizo projetos acadêmicos e pessoais para transformar meus estudos
 
 * SQL
 * PostgreSQL
-
-### Conceitos
-
-* APIs REST
-* Programação Orientada a Objetos
-* DTOs
-* Guards
-* Interceptors
-* Exception Filters
-* Autenticação e autorização
-* Git e GitHub
-
 ---
 
 
