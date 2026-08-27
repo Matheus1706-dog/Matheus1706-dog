@@ -87,21 +87,6 @@ Projetos desenvolvidos durante meus estudos de Java e POO.
 
 ---
 
-### Projeto ATM
-
-Projeto desenvolvido em C para praticar fundamentos de programação e lógica.
-
-**Conceitos praticados:**
-
-* Variáveis
-* Condicionais
-* Estruturas de repetição
-* Funções
-* Entrada e saída de dados
-* Estruturas de controle
-
----
-
 ## 📚 Atualmente estudando
 
 * Desenvolvimento Backend
