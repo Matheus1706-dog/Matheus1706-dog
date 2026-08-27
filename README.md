@@ -20,6 +20,22 @@ Atualmente utilizo projetos acadêmicos e pessoais para transformar meus estudos
 
 ## 🛠️ Tecnologias
 
+## ferramentas 
+
+* Figma
+* VScode
+* Note.js
+* visualg
+* Mysql 
+
+## linguagens
+
+* C
+* C++
+* C#
+* python
+* java
+
 ### Backend
 
 * TypeScript
