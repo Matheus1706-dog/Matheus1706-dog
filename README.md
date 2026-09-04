@@ -62,8 +62,6 @@
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45" title="Node.js"/>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="45" title="NestJS"/>
-
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" title="Java"/>
 
 </p>
@@ -82,8 +80,6 @@
 
 <p align="left">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" title="Git"/>
-
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" title="GitHub"/>
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" title="VS Code"/>
@@ -101,12 +97,10 @@ Backend Development
         ├── 🌱 Spring Boot
         ├── 🔷 TypeScript
         ├── 🟢 Node.js
-        ├── 🐈 NestJS
         ├── 🌐 APIs REST
         ├── 🗄️ Banco de Dados
         ├── 🐳 Docker
         ├── 🔀 Git & GitHub
-        └── 🏗️ Arquitetura de Software
 ```
 
 ---
@@ -170,40 +164,16 @@ O objetivo é transformar conhecimentos teóricos em aplicações práticas e au
 
 ## 🎯 Objetivos
 
-* [x] Criar projetos para praticar programação
-* [x] Utilizar Git e GitHub
-* [x] Desenvolver projetos acadêmicos
-* [ ] 🚀 Conquistar meu primeiro estágio em desenvolvimento
-* [ ] ☕ Aprofundar Java
-* [ ] 🌱 Aprender Spring Boot
-* [ ] 🐳 Aprender Docker
-* [ ] 🌐 Desenvolver APIs REST completas
-* [ ] 🏗️ Aprofundar conhecimentos em arquitetura
-* [ ] 💼 Construir um portfólio profissional
-
----
-
-## 📈 Minha jornada
-
-```text
-Lógica de Programação
-        ↓
-       C / C++
-        ↓
-Programação Orientada a Objetos
-        ↓
-Java / C# / Python
-        ↓
-TypeScript / Node.js
-        ↓
-NestJS + APIs REST
-        ↓
-Banco de Dados
-        ↓
-Java + Spring Boot
-        ↓
-🚀 Backend Developer
-```
+*  Criar projetos para praticar programação
+*  Utilizar Git e GitHub
+*  Desenvolver projetos acadêmicos
+* 🚀 Conquistar meu primeiro estágio em desenvolvimento
+*  ☕ Aprofundar Java
+*  🌱 Aprender Spring Boot
+*  🐳 Aprender Docker
+*  🌐 Desenvolver APIs REST completas
+*  🏗️ Aprofundar conhecimentos em arquitetura
+*  💼 Construir um portfólio profissional
 
 ---
 
