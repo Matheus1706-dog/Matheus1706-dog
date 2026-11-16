@@ -7,7 +7,7 @@
 
 # 👋 Olá! Eu sou Matheus Carvalho
 
-### 💻 Backend Developer | 🎓 Engenharia de Software
+### 💻 desenvolvedor full stack | 🎓 Engenharia de Software
 
 <p>
   <a href="https://github.com/Matheus1706-dog">
