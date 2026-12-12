@@ -165,15 +165,8 @@ O objetivo é transformar conhecimentos teóricos em aplicações práticas e au
 ## 🎯 Objetivos
 
 *  Criar projetos para praticar programação
-*  Utilizar Git e GitHub
-*  Desenvolver projetos acadêmicos
+*  Desenvolver mais projetos acadêmicos
 * 🚀 Conquistar meu primeiro estágio em desenvolvimento
-*  ☕ Aprofundar Java
-*  🌱 Aprender Spring Boot
-*  🐳 Aprender Docker
-*  🌐 Desenvolver APIs REST completas
-*  🏗️ Aprofundar conhecimentos em arquitetura
-*  💼 Construir um portfólio profissional
 
 ---
 
